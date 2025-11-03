@@ -1,7 +1,7 @@
 import express from 'express'
 const app = express()
 
-// Simula validación de token JWT
+
 app.get('/auth/verify', (req, res) => {
   const auth = req.headers.authorization
   if (!auth || !auth.startsWith('Bearer ')) return res.sendStatus(401)
